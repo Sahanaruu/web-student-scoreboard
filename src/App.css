@@ -1,0 +1,319 @@
+/* ===== Reset & Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a202c;
+  min-height: 100vh;
+}
+
+/* ===== App Layout ===== */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.main {
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ===== Header ===== */
+.header {
+  background: linear-gradient(135deg, #1e3a5f, #2d6a9f);
+  color: white;
+  padding: 24px 32px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-icon {
+  font-size: 2.4rem;
+}
+
+.header-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.header-subtitle {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+
+/* ===== Section Titles ===== */
+.section-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 14px;
+  padding-left: 4px;
+  border-left: 4px solid #2d6a9f;
+  padding-left: 10px;
+}
+
+/* ===== Table Section ===== */
+.table-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.student-table thead {
+  background: #1e3a5f;
+  color: white;
+}
+
+.student-table thead th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.student-table thead th:first-child {
+  border-radius: 8px 0 0 0;
+}
+.student-table thead th:last-child {
+  border-radius: 0 8px 0 0;
+}
+
+.student-row {
+  border-bottom: 1px solid #e2e8f0;
+  transition: background 0.15s;
+}
+
+.student-row:last-child {
+  border-bottom: none;
+}
+
+.student-row:hover {
+  background: #f7fafc;
+}
+
+.student-table td {
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+.td-index {
+  color: #718096;
+  font-size: 0.85rem;
+  width: 40px;
+}
+
+.td-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.td-score {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #1e3a5f;
+}
+
+/* ===== Pass / Fail Badge ===== */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.badge-pass {
+  background: #c6f6d5;
+  color: #22543d;
+  border: 1px solid #9ae6b4;
+}
+
+.badge-fail {
+  background: #fed7d7;
+  color: #742a2a;
+  border: 1px solid #fc8181;
+}
+
+/* ===== Update Score ===== */
+.update-group {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.score-input {
+  width: 80px;
+  padding: 7px 10px;
+  border: 1.5px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #2d3748;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.score-input:focus {
+  border-color: #2d6a9f;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-update {
+  background: #2d6a9f;
+  color: white;
+}
+
+.btn-update:hover {
+  background: #1e3a5f;
+}
+
+.btn-add {
+  background: #276749;
+  color: white;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+}
+
+.btn-add:hover {
+  background: #1c4532;
+}
+
+/* ===== Empty Message ===== */
+.empty-msg {
+  text-align: center;
+  color: #a0aec0;
+  font-style: italic;
+  padding: 24px;
+}
+
+/* ===== Form Section ===== */
+.form-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.form-card {
+  background: #f7fafc;
+  border: 1.5px dashed #bee3f8;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.form-btn-group {
+  flex: 0;
+  min-width: auto;
+}
+
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.form-input {
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e0;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  color: #2d3748;
+  background: white;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #2d6a9f;
+  box-shadow: 0 0 0 3px rgba(45,106,159,0.1);
+}
+
+.form-error {
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #fc8181;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.88rem;
+  margin-bottom: 12px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .header {
+    padding: 18px 16px;
+  }
+  .header-title {
+    font-size: 1.4rem;
+  }
+  .form-row {
+    flex-direction: column;
+  }
+  .form-btn-group {
+    width: 100%;
+  }
+  .btn-add {
+    width: 100%;
+  }
+}
